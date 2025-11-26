@@ -1,0 +1,16 @@
+---
+# tasks file for Cambia_Propiedad_ruizdiaz
+
+- name: Dar propiedad a alumno
+  file:
+    path: /UTN/Alumno
+    owner: alumno
+    group: GAlumnos
+    state: directory
+
+- name: Dar propiedad a profesor
+  file:
+    path: /UTN/Profesor
+    owner: profesor
+    group: GProfesores
+    state: directory

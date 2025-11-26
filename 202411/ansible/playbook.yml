@@ -1,0 +1,14 @@
+---
+- name: Ejecutar roles del recuperatorio
+  hosts: localhost
+  become: yes
+
+  roles:
+    - 2PRecuperatorio
+    - Crea_Carpetas_ruizdiaz
+    - Cambia_Propiedad_ruizdiaz
+    - Sudoers_ruizdiaz
+
+
+
+

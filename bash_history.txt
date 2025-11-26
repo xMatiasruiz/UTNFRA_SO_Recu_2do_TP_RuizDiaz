@@ -1,0 +1,273 @@
+git --v
+sudo install git 
+sudo apt install git
+sudo apt install tree
+# Add Docker's official GPG key:
+sudo apt update
+sudo apt install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+# Add the repository to Apt sources:
+sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+Components: stable
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+sudo docker run hello-world
+git clone https://github.com/sofiasartori/UTN-FRA_SO_Examenes.git
+ls -l
+ls -la
+cd
+cd ~/UTN-FRA_SO_Examenes/202411
+ls -l
+chmod +x script_Precondicion.sh
+./script_script_Precondicion.sh
+./script_Precondicion.sh
+source ~/bash.rc
+source ~/.bash.rc
+ls -l
+source ~/.bashrc
+ls -l
+source ~/.bashrc
+ls -l
+cd..
+cd
+pwd
+ls -l
+sudo apt install -y ansible
+ls -l
+tree --version
+ansible --version
+docker --version
+sudo groupadd docker
+sudo usermod -aG docker mruizdiaz
+sudo systemctl restart docker
+exit
+docker ps
+ansible --version 
+cat /etc/ansible/host
+cat /etc/ansible/hosts
+ansible all -m ping
+sudo mkdir -p /etc/ansible
+echo "localhost ansible_connection=local" | sudo tee/etc/ansible/host
+echo "localhost ansible_connection=local" | sudo tee/etc/ansible/hosts
+echo "localhost ansible_connection=local" | sudo tee /etc/ansible/hosts
+ansible all -m ping
+./UTN-FRA_SO_Examenes/202411/script_Precondicion.sh
+source ~/.bashrc
+ls -l
+lsblk
+pwd
+cd ~/RTA_Examen_20251126
+nano Punto_A.sh
+chmod +x Punto_A.sh
+./Punto_A.sh
+lsblk
+sudo vgdiplay vg_datos
+sudo lvdisplay
+swapon --show
+df -h | grep -E "docker|Multimedia" 
+/usr/local/bin/mruizdiaz_clasif_animales.sh
+ls -l
+sudo nano /usr/local/bin/mruizdiaz_clasif_animales.sh
+sudo chmod +x /usr/local/bin/mruizdiaz_clasif_animales.sh
+cat <<EOF > /tmp/animales.txt
+2024119 - Animal: Pato - Habitat: TO
+2024119 - Animal: Perro - Habitat: TM
+2024119 - Animal: Gallina - Habitat: TO
+2024119 - Animal: Ballena - Habitat: AG
+EOF
+
+/usr/local/bin/mruizdiaz_clasif_animales.sh
+tree ~/RTA_Examen_*/animales
+sudo rm /usr/local/bin/mruizdiaz_clasif_animales.sh
+sudo nano /usr/local/bin/mruizdiaz_clasif_animales.sh
+sudo chmod +x /usr/local/bin/mruizdiaz_clasif_animales.sh
+/usr/local/bin/mruizdiaz_clasif_animales.sh
+tree ~/RTA_Examen_20251126/animales
+cat <<EOF > /tmp/animales.txt
+2024119 - Animal: Pato - Habitat: TO
+2024119 - Animal: Perro - Habitat: TM
+2024119 - Animal: Gallina - Habitat: TO
+2024119 - Animal: Ballena - Habitat: AG
+2024119 - Animal: Gato - Habitat: TM
+EOF
+
+sudo nano /usr/local/bin/mruizdiaz_clasif_animales.sh
+/usr/local/bin/mruizdiaz_clasif_animales.sh
+tree ~/RTA_Examen_20251126/animales
+rm -rf ~/RTA_Examen_20251126/animales
+mkdir -p ~/RTA_Examen_20251126/tmp/animales
+sudo nano /usr/local/bin/mruizdiaz_clasif_animales.sh
+cat <<EOF > /tmp/animales.txt
+2024119 - Animal: Pato - Habitat: TO
+2024119 - Animal: Perro - Habitat: TM
+2024119 - Animal: Gallina - Habitat: TO
+2024119 - Animal: Ballena - Habitat: AG
+2024119 - Animal: Gato - Habitat: TM
+EOF
+
+/usr/local/bin/mruizdiaz_clasif_animales.sh
+tree /home/mruizdiaz/RTA_Examen_20251126/tmp/animales
+ls -l
+~/RTA_Examen_20251126
+cd ~/RTA_Examen_20251126
+ls -l
+cat Punto_B.sh
+cat Punto_A.sh
+cd ~/RTA_Examen_20251126
+nano Punto_B.sh
+chmod +x Punto_B.sh
+./Punto_B.sh
+tree ~/RTA_Examen_20251126/tmp/animales
+ls -l
+tree ~/RTA_Examen_20251126
+pwd
+ls -l /tmp/animales.txt
+cp /tmp/animales.txt ~/RTA_Examen_20251126/
+ls -l animales.txt
+cp /usr/local/bin/mruizdiaz_clasif_animales.sh ~/RTA_Examen_20251126/
+chmod +x ~/RTA_Examen_20251126/mruizdiaz_clasif_animales.sh
+ls -l mruizdiaz_clasif_animales.sh
+cp -r ~/RTA_Examen_20251126/tmp/animales ~/RTA_Examen_20251126/animales
+tree ~/RTA_Examen_20251126/animales
+tree ~/RTA_Examen_20251126
+cd ~/UTN-FRA_SO_Examenes/202411/docker
+ls -l
+nano web/index.html
+docker build -t web2-ruizdiaz . 
+docker images | grep web2
+tree ~/UTN-FRA_SO_Examenes/202411/docker
+nano Dockerfile
+ls -l
+docker build -t web2-ruizdiaz . 
+lsblk
+sudo vgs --units m --separator ',' --noheadings -o vg_name,vg_size,vg_free
+sudo lvs --units m --separator ',' --noheadings -o lv_name,lv_size,vg_name
+df -h /var/lib/docker || mount | grep /var/lib/docker || true
+sudo lvextend -L +500M -r /dev/vg_datos/lv_docker
+sudo lvs --units m -o lv_name,lv_size,vg_name
+df -h /var/lib/docker
+cd ~/UTN-FRA_SO_Examenes/202411/docker
+docker build -t web2-ruizdiaz .
+nano web/index.html
+whoami 
+id - u mruizdiaz
+id -u mruizdiaz
+sudo grep mruizdiaz /etc/shadow
+nano web/file/info.txt
+docker images | grep web2
+docker login
+docker tag web2-ruizdiaz xmatiasruiz/web2-ruizdiaz:latest
+docker push xmatiasruiz/web2-ruizdiaz:latest
+nano docker-compose.yml
+docker compose up -d
+docker ps
+ip a
+curl http://localhost:81
+curl -i http://localhost:81
+nano ~/UTN-FRA_SO_Examenes/202411/docker/web/file/info.txt
+docker-compose.yml
+docker build -t web2-ruizdiaz . 
+docker login
+docker tag web2-ruizdiaz xmatiasruiz/web2-ruizdiaz
+docker push xmatiasruiz/web2-ruizdiaz
+nano docker-compose.yml
+docker exec -it docker-web-1 cat /usr/share/nginx/html/file/info.txt
+curl -i http://localhost:81
+docker ps
+docker inspect docker-web-1 | grep /usr/share/nginx/html/file
+docker pull xmatiasruiz/web2-ruizdiaz
+tree docker
+ls -l
+cd ~/UTN-FRA_SO_Examenes
+tree ~/UTN-FRA_SO_Examenes
+tree ~/UTN-FRA_SO_Examenes/RTA_Examen_20251126
+cd ~/RTA_Examen_20251126
+tree ~/RTA_Examen_20251126
+cat Punto_C.sh
+cat Punto_B.sh
+cd ~/UTN-FRA_SO_Examenes
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411/ansible
+ls -l
+nano ~/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles
+ls -l
+ansible-galaxy init Crea_Carpetas_ruizdiaz
+ls -l 
+ansible-galaxy init Cambia_Propiedad_ruizdiaz
+ansible-galaxy init Sudoers_ruizdiaz
+ls -l
+tree ~/UTN-FRA_SO_Examenes/202411/ansible/roles
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/2PRecuperatorio
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/2PRecuperatorio/tasks
+ls -l
+nano main.yml
+cd .. 
+cd ~/Crea_Carpetas_ruizdiaz/tasks
+ls -l
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Crea_Carpetas_ruizdiaz
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Crea_Carpetas_ruizdiaz/tasks
+nano main.yml
+cd .. 
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Cambia_Propiedades_ruizdiaz/tasks
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Cambia_Propiedad}_ruizdiaz/tasks
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Cambia_Propiedad_ruizdiaz/tasks
+nano main.yml
+cd .. 
+cd ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Sudoers_ruizdiaz/tasks
+nano main.yml
+cd .. 
+cd ..
+ls -l
+cd ~/RTA_Examen_20251126
+ls -l
+nano Punto_D.sh
+chmod +x ~/RTA_Examen_20251126/Punto_D.sh
+cd ~/UTN-FRA_SO_Examen_Examenes/202411/ansible
+ansible-playbook playbook.yml
+cd ~/UTN-FRA_SO_Examen_Examenes/202411/ansible
+cd ~/UTN-FRA_SO_Examenes/202411/ansible
+nano Punto_D.sh
+cd ~/RTA_Examen_20251126
+ls -l
+nano Punto_D.sh
+cd ~/UTN-FRA_SO_Examenes/202411/ansible ansible-playbook playbook.yml
+cd ~/UTN-FRA_SO_Examenes/202411/ansible
+ansible-playbook playbook.yml
+nano ~/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml
+ansible-playbook playbook.yml
+nano ~/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml
+ansible-playbook playbook.yml
+nano ~/UTN-FRA_SO_Examenes/202411/ansible/roles/Crea_Carpetas_ruizdiaz/tasks/main.yml
+ansible-playbook playbook.yml
+cd ..
+ls -l
+cd ..
+ls -l
+cd ~/RTA_Examen_20251126
+ls -l
+cat Punto_D.sh
+sudo tree /UTN
+cd ~
+ls -l
+pwd
+mkdir UTNFRA_SO_Recu_2do_TP_RuizDiaz
+cd UTNFRA_SO_Recu_2do_TP_RuizDiaz
+git init
+cp -r ~/UTN-FRA_SO_Examenes/202411 .
+cp -r ~/RTA_Examen_20251126 .
+history -a

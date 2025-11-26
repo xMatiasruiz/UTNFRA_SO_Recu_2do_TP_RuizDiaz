@@ -1,0 +1,9 @@
+version: '3'
+
+services:
+    web:
+      image: xmatiasruiz/web2-ruizdiaz:latest  
+      ports: 
+        - "81:80"
+      volumes:
+        - ./web/file:/usr/share/nginx/html/file

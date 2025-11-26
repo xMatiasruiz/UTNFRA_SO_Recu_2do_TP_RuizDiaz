@@ -1,0 +1,81 @@
+2025-11-26 09:25:07,992 p=34981 u=mruizdiaz n=ansible | ERROR! Syntax Error while loading YAML.
+  mapping values are not allowed in this context
+
+The error appears to be in '/home/mruizdiaz/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml': line 3, column 8, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+ -name: Ejecutar roles del recuperatorio
+  hosts: localhost
+       ^ here
+
+2025-11-26 09:27:13,026 p=35187 u=mruizdiaz n=ansible | ERROR! Syntax Error while loading YAML.
+  did not find expected '-' indicator
+
+The error appears to be in '/home/mruizdiaz/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml': line 6, column 3, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+
+  roles:
+  ^ here
+
+2025-11-26 09:28:11,251 p=35283 u=mruizdiaz n=ansible | ERROR! Syntax Error while loading YAML.
+  found unexpected end of stream
+
+The error appears to be in '/home/mruizdiaz/UTN-FRA_SO_Examenes/202411/ansible/roles/Crea_Carpetas_ruizdiaz/tasks/main.yml': line 21, column 1, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+(specified line no longer in file, maybe it changed?)
+2025-11-26 09:29:45,478 p=35441 u=mruizdiaz n=ansible | PLAY [Ejecutar roles del recuperatorio] ************************************************************************************************************************************************************
+2025-11-26 09:29:45,490 p=35441 u=mruizdiaz n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************************************
+2025-11-26 09:29:46,244 p=35441 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:29:46,249 p=35441 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear grupo GProfesores] ***************************************************************************************************************************************************
+2025-11-26 09:29:46,446 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:46,451 p=35441 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear grupo GAlumnos] ******************************************************************************************************************************************************
+2025-11-26 09:29:46,568 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:46,573 p=35441 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear usuario profesor] ****************************************************************************************************************************************************
+2025-11-26 09:29:46,820 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:46,824 p=35441 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear usuario alumno] ******************************************************************************************************************************************************
+2025-11-26 09:29:47,003 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,007 p=35441 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN] **************************************************************************************************************************************************
+2025-11-26 09:29:47,172 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,176 p=35441 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN/Alumno] *******************************************************************************************************************************************
+2025-11-26 09:29:47,284 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,288 p=35441 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN/Profesor] *****************************************************************************************************************************************
+2025-11-26 09:29:47,397 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,401 p=35441 u=mruizdiaz n=ansible | TASK [Cambia_Propiedad_ruizdiaz : Dar propiedad a alumno] ******************************************************************************************************************************************
+2025-11-26 09:29:47,508 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,512 p=35441 u=mruizdiaz n=ansible | TASK [Cambia_Propiedad_ruizdiaz : Dar propiedad a profesor] ****************************************************************************************************************************************
+2025-11-26 09:29:47,619 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,624 p=35441 u=mruizdiaz n=ansible | TASK [Sudoers_ruizdiaz : Permitir al grupo GProfesores usar sudo sin contraseña] *******************************************************************************************************************
+2025-11-26 09:29:47,943 p=35441 u=mruizdiaz n=ansible | changed: [localhost]
+2025-11-26 09:29:47,944 p=35441 u=mruizdiaz n=ansible | PLAY RECAP *****************************************************************************************************************************************************************************************
+2025-11-26 09:29:47,945 p=35441 u=mruizdiaz n=ansible | localhost                  : ok=11   changed=10   unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 09:29:59,827 p=35881 u=mruizdiaz n=ansible | PLAY [Ejecutar roles del recuperatorio] ************************************************************************************************************************************************************
+2025-11-26 09:29:59,835 p=35881 u=mruizdiaz n=ansible | TASK [Gathering Facts] *****************************************************************************************************************************************************************************
+2025-11-26 09:30:00,511 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:00,515 p=35881 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear grupo GProfesores] ***************************************************************************************************************************************************
+2025-11-26 09:30:00,697 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:00,701 p=35881 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear grupo GAlumnos] ******************************************************************************************************************************************************
+2025-11-26 09:30:00,806 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:00,810 p=35881 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear usuario profesor] ****************************************************************************************************************************************************
+2025-11-26 09:30:01,024 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,028 p=35881 u=mruizdiaz n=ansible | TASK [2PRecuperatorio : Crear usuario alumno] ******************************************************************************************************************************************************
+2025-11-26 09:30:01,155 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,159 p=35881 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN] **************************************************************************************************************************************************
+2025-11-26 09:30:01,323 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,327 p=35881 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN/Alumno] *******************************************************************************************************************************************
+2025-11-26 09:30:01,443 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,447 p=35881 u=mruizdiaz n=ansible | TASK [Crea_Carpetas_ruizdiaz : Crear carpeta UTN/Profesor] *****************************************************************************************************************************************
+2025-11-26 09:30:01,554 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,558 p=35881 u=mruizdiaz n=ansible | TASK [Cambia_Propiedad_ruizdiaz : Dar propiedad a alumno] ******************************************************************************************************************************************
+2025-11-26 09:30:01,670 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,675 p=35881 u=mruizdiaz n=ansible | TASK [Cambia_Propiedad_ruizdiaz : Dar propiedad a profesor] ****************************************************************************************************************************************
+2025-11-26 09:30:01,797 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:01,802 p=35881 u=mruizdiaz n=ansible | TASK [Sudoers_ruizdiaz : Permitir al grupo GProfesores usar sudo sin contraseña] *******************************************************************************************************************
+2025-11-26 09:30:02,081 p=35881 u=mruizdiaz n=ansible | ok: [localhost]
+2025-11-26 09:30:02,082 p=35881 u=mruizdiaz n=ansible | PLAY RECAP *****************************************************************************************************************************************************************************************
+2025-11-26 09:30:02,082 p=35881 u=mruizdiaz n=ansible | localhost                  : ok=11   changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

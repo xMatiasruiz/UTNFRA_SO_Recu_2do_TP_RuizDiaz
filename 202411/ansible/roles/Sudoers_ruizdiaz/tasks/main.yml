@@ -1,0 +1,8 @@
+---
+# tasks file for Sudoers_ruizdiaz
+
+- name: Permitir al grupo GProfesores usar sudo sin contraseña
+  copy:
+    dest: /etc/sudoers.d/GProfesores
+    content: "GProfesores ALL=(ALL) NOPASSWD:ALL"
+    mode: '0440'

@@ -1,0 +1,4 @@
+
+ Nombre de tu usuario: mruizdiaz
+  ID de tu usuario: 1005
+  hash pass de tu usuario: $6$a8DIKwWkFtOkBBqU$4ISvvyqyAsC//KllURRxn/9YeGu/LGga4jEowUKVx0HwskDGMO..9jq3O4vgObbHAfd3kSd9hTyyUT6aIckHy0:20418

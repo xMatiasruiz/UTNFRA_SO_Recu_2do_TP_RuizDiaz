@@ -1,0 +1,5 @@
+2024119 - Animal: Pato - Habitat: TO
+2024119 - Animal: Perro - Habitat: TM
+2024119 - Animal: Gallina - Habitat: TO
+2024119 - Animal: Ballena - Habitat: AG
+2024119 - Animal: Gato - Habitat: TM
